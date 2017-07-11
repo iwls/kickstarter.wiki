@@ -18,17 +18,15 @@ Welcome to the kickstarter wiki!
         you can copy the link, to copy the repository local
         this will pull all information in. 
 
-d/ git status ( you have an untracket file => Github doesnt know the file exists)
-e/ git add <Filename>.<extension>
-f/ git commmit -m "<message body>" -- this commits the new file to github and adds a message
-    #it is still not on the github website , you still need to push it
-g/ git push   #This will push the files from the computer to Github
-
 ## II. Add a new file:
-    A. **git add <Filename>.<extension>**
-    B. **git commmit -m "<message body>"**  #This commits the new file to github and adds a message
-    C. **git push**        #This will push the files from the computer to Github
+    A. git add <Filename>.<extension>
+    B. git commmit -m "<message body>"  #This commits the new file to github and adds a message
+    C. git push        #This will push the files from the computer to Github
 
 
 ## III. To update your local file again with the latest changes online:
     use command: git pull
+
+## IV. other usefull commands: 
+    A. git status  #shows you the status of your files ( which have been added, committed but not yet pushed etc)
+    B. git log     #shows the log of git
