@@ -1,8 +1,8 @@
 Welcome to the kickstarter wiki!
 
-INSTRUCTIONS TO USE GIT HUB
+# INSTRUCTIONS TO USE GIT HUB
 
-I. To start New repository
+## I. To start New repository
   1. create a new Repository ( project) on www.github.com
   2. Download that folder to your local computer. To do this:
 
@@ -24,7 +24,11 @@ f/ git commmit -m "<message body>" -- this commits the new file to github and ad
     #it is still not on the github website , you still need to push it
 g/ git push   #This will push the files from the computer to Github
 
-II. 
+## II. Add a new file:
+    A. git add <Filename>.<extension>
+    B. git commmit -m "<message body>"  #This commits the new file to github and adds a message
+    C. git push        #This will push the files from the computer to Github
 
-III. To update your local file again with the latest changes online:
+
+## III. To update your local file again with the latest changes online:
     use command: git pull
