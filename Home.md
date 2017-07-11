@@ -15,7 +15,7 @@ I. To start New repository
         cd and cd.. to move to the next folder or the previous onenb
 
      c. git clone https://github.com/<reporsitoryname>.git  
-        you can copy the link), to copy the repository local
+        you can copy the link, to copy the repository local
         this will pull all information in. 
 
 d/ git status ( you have an untracket file => Github doesnt know the file exists)
@@ -24,5 +24,7 @@ f/ git commmit -m "<message body>" -- this commits the new file to github and ad
     #it is still not on the github website , you still need to push it
 g/ git push   #This will push the files from the computer to Github
 
-II. To update your local file again with the latest changes online:
+II. 
+
+III. To update your local file again with the latest changes online:
     use command: git pull
