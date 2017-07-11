@@ -1,4 +1,4 @@
-# Pandas data handling
+# Pandas Data Handling
 
 # Matplotlib
 
