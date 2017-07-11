@@ -25,9 +25,9 @@ f/ git commmit -m "<message body>" -- this commits the new file to github and ad
 g/ git push   #This will push the files from the computer to Github
 
 ## II. Add a new file:
-    A. git add <Filename>.<extension>
-    B. git commmit -m "<message body>"  #This commits the new file to github and adds a message
-    C. git push        #This will push the files from the computer to Github
+    A. **git add <Filename>.<extension>**
+    B. **git commmit -m "<message body>"**  #This commits the new file to github and adds a message
+    C. **git push**        #This will push the files from the computer to Github
 
 
 ## III. To update your local file again with the latest changes online:
