@@ -1,7 +1,7 @@
 # Useful Python Code 
 
 ###  Pandas Data Handling
-
+- dates in pandas: https://pandas.pydata.org/pandas-docs/stable/api.html#datetimelike-properties
 ### Matplotlib
 
 ### Seaborn
